@@ -4,3 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+cortex-m = "0.7.10"
+cortex-m-rt = "0.7.7"
+embedded-hal = "0.2"
+panic-halt = "1.0.0"
+rp-pico = "0.9.0"
