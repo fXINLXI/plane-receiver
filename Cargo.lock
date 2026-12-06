@@ -311,8 +311,11 @@ dependencies = [
  "cortex-m",
  "cortex-m-rt",
  "embedded-hal 0.2.7",
+ "heapless",
  "panic-halt",
  "rp-pico",
+ "usb-device",
+ "usbd-serial",
 ]
 
 [[package]]
@@ -497,6 +500,18 @@ checksum = "933ddfe67aeea136ba2f65e202de8a5944c3da53639ffc301aabbca2e8b4f06b"
 dependencies = [
  "heapless",
  "portable-atomic",
+]
+
+[[package]]
+name = "usbd-serial"
+version = "0.2.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "065e4eaf93db81d5adac82d9cef8f8da314cb640fa7f89534b972383f1cf80fc"
+dependencies = [
+ "embedded-hal 0.2.7",
+ "embedded-io",
+ "nb 1.1.0",
+ "usb-device",
 ]
 
 [[package]]
